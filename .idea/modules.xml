@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Classes Objects and Encapsulation/Classes Objects and Encapsulation.iml" filepath="$PROJECT_DIR$/Classes Objects and Encapsulation/Classes Objects and Encapsulation.iml" />
       <module fileurl="file://$PROJECT_DIR$/Inheritance and Polymorphism/Inheritance and Polymorphism/Inheritance and Polymorphism.iml" filepath="$PROJECT_DIR$/Inheritance and Polymorphism/Inheritance and Polymorphism/Inheritance and Polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Inheritance and _Polymorphism/Inheritance and _Polymorphism.iml" filepath="$PROJECT_DIR$/Inheritance and _Polymorphism/Inheritance and _Polymorphism.iml" />
       <module fileurl="file://$PROJECT_DIR$/java_learning_and_assignments_2.iml" filepath="$PROJECT_DIR$/java_learning_and_assignments_2.iml" />
     </modules>
   </component>
