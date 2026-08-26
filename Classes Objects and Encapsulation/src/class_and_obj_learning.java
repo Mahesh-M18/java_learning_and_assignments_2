@@ -1,5 +1,5 @@
 public class class_and_obj_learning {
-    static void main(String[] args) {
+    public static void main(String[] args) {
 
     }
 }
