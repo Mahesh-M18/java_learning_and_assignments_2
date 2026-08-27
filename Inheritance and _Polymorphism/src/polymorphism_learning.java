@@ -31,6 +31,9 @@ class PolyDeveloper extends PolyEmployee {
     }
 }
 /*
+Polymorphism - Allows the same method call to behave differently depending on the object.
+
+
 class Employee {
 
     void work() {
