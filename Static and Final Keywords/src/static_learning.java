@@ -51,7 +51,7 @@ Student.college is shared.
 You should generally access static members using the class name:
 System.out.println(Student.college);
 
-Static Method
+Static Method //cannot be overriden
 class Calculator {
 
     static int add(int a, int b) {
@@ -81,5 +81,38 @@ class Test {
     }
 }
 
+| Usage                   | Can it be changed/overridden? | Meaning                                                  |
+| ----------------------- | ----------------------------- | -------------------------------------------------------- |
+| `static variable`       | ✅ Can be changed              | Belongs to the class                                     |
+| `static final variable` | ❌ Cannot be changed           | Class-level constant                                     |
+| `static method`         | ❌ Cannot be overridden        | Belongs to the class; can be **hidden** by a child class |
+| `static block`          | ❌ Cannot be overridden        | Executes when the class is loaded                        |
+| `static class`          | ❌ Cannot be overridden        | A static nested class belongs to the outer class         |
 
+
+Static Block
+
+A static block is a block of code that runs once when the class is loaded,
+before main() or any object is created.
+
+static {
+    System.out.println("Static block");
+}
+
+It is mainly used for initializing static variables.
+
+Static Class
+
+In Java, a top-level class cannot be static. Only a nested class can be declared static.
+
+class Outer {
+    static class Inner {
+        // code
+    }
+}
+
+A static nested class belongs to the outer class, not to an object of the outer class.
+It can be created without creating an Outer object:
+
+Outer.Inner obj = new Outer.Inner();
  */

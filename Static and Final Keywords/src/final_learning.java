@@ -1,5 +1,14 @@
 public class final_learning {
+    public static void main(String[] args) {
+        final int x=10; // final variable
+        System.out.println(x);
+        display();
+    }
+    final static void display(){
+        System.out.println("final Method");
+    }
 }
+final class utils{} //final class
 /*
 final means something cannot be changed further.
 
@@ -92,5 +101,10 @@ belongs to the class
 final
   ↓
 cannot be changed
+
+| `final variable` | Cannot be reassigned |
+| `final method`   | Cannot be overridden |
+| `final class`    | Cannot be extended   |
+
 
  */
