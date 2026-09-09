@@ -1,4 +1,4 @@
-package Bank;
+package bank;
 
 public class BankAccount {
 
@@ -13,7 +13,7 @@ public class BankAccount {
 
     public void deposit(double amount) {
         if (amount > 0) {
-            balance+=amount;
+            balance += amount;
             System.out.println("Deposited : " + amount);
         } else {
             System.out.println("Invalid deposit amount");

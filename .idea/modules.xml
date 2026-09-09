@@ -2,12 +2,12 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Abstraction and Interface/Abstraction and Interface.iml" filepath="$PROJECT_DIR$/Abstraction and Interface/Abstraction and Interface.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Classes Objects and Encapsulation/Classes Objects and Encapsulation.iml" filepath="$PROJECT_DIR$/Classes Objects and Encapsulation/Classes Objects and Encapsulation.iml" />
       <module fileurl="file://$PROJECT_DIR$/Inheritance and Polymorphism/Inheritance and Polymorphism/Inheritance and Polymorphism.iml" filepath="$PROJECT_DIR$/Inheritance and Polymorphism/Inheritance and Polymorphism/Inheritance and Polymorphism.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Inheritance and _Polymorphism/Inheritance and _Polymorphism.iml" filepath="$PROJECT_DIR$/Inheritance and _Polymorphism/Inheritance and _Polymorphism.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Static and Final Keywords/Static and Final Keywords.iml" filepath="$PROJECT_DIR$/Static and Final Keywords/Static and Final Keywords.iml" />
-      <module fileurl="file://$PROJECT_DIR$/java_learning_and_assignments_2.iml" filepath="$PROJECT_DIR$/java_learning_and_assignments_2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/abstraction-and-interface/abstraction-and-interface.iml" filepath="$PROJECT_DIR$/abstraction-and-interface/abstraction-and-interface.iml" />
+      <module fileurl="file://$PROJECT_DIR$/classes-objects-and-polymorphism/classes-objects-and-polymorphism.iml" filepath="$PROJECT_DIR$/classes-objects-and-polymorphism/classes-objects-and-polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/inheritance-and-polymorphism/inheritance-and-polymorphism.iml" filepath="$PROJECT_DIR$/inheritance-and-polymorphism/inheritance-and-polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/oops-concepts.iml" filepath="$PROJECT_DIR$/oops-concepts.iml" />
+      <module fileurl="file://$PROJECT_DIR$/static-and-final-keywords/static-and-final-keywords.iml" filepath="$PROJECT_DIR$/static-and-final-keywords/static-and-final-keywords.iml" />
     </modules>
   </component>
 </project>
